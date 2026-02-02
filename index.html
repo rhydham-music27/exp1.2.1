@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Character Counter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Character Counter</h1>
+            <p>Type below to see live statistics</p>
+        </header>
+
+        <main class="counter-card">
+            <div class="input-wrapper">
+                <textarea 
+                    id="textInput" 
+                    placeholder="Start typing specific details here..." 
+                    autofocus
+                ></textarea>
+            </div>
+            
+            <div class="stats-container">
+                <div class="stat-box">
+                    <span id="charCount" class="stat-number">0</span>
+                    <span class="stat-label">Characters</span>
+                </div>
+                <div class="stat-box">
+                    <span id="wordCount" class="stat-number">0</span>
+                    <span class="stat-label">Words</span>
+                </div>
+            </div>
+
+            <div class="limit-indicator">
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+                <span id="limitText" class="limit-text">0 / 200</span>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
